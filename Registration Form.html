@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="stylesheet2.css" />
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form action="thankyou.html" method="get" autocomplete="on">
+      <fieldset>
+        <legend>Personal Information</legend>
+        <table cellpadding="8">
+          <tr>
+            <td><label for="fname">First Name:</label></td>
+            <td>
+              <input
+                type="text"
+                id="fname"
+                name="fname"
+                placeholder="ex: ****"
+                required
+                autocomplete="given-name"
+              />
+              <p class="tooltip">ENTER YOUR NAME</p>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="lname">Last Name:</label></td>
+            <td>
+              <input
+                type="text"
+                id="lname"
+                name="lname"
+                placeholder="ex: *****"
+                required
+                autocomplete="family-name"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="mob">Mobile Number:</label></td>
+            <td>
+              <input
+                type="tel"
+                id="mob"
+                name="mob"
+                placeholder="ex: xxxxxxxxxx"
+                required
+                autocomplete="tel"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="email">Email:</label></td>
+            <td>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="ex: sh@gmail.com"
+                required
+                autocomplete="email"
+              />
+              <p class="tooltip">ENTER YOUR EMAIL</p>
+              <img class="valid" src="accept.png" alt="valid" />
+              <img class="invalid" src="shape.png" alt="invalid" />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="password">Password:</label></td>
+            <td>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                minlength="6"
+                required
+                placeholder="Create password"
+                autocomplete="new-password"
+              />
+              <p class="tooltip">
+                At least 6 characters, include special character
+              </p>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="cpassword">Confirm Password:</label></td>
+            <td>
+              <input
+                type="password"
+                id="cpassword"
+                name="cpassword"
+                minlength="6"
+                required
+                placeholder="Re-enter password"
+                autocomplete="new-password"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="dob">Date of Birth:</label></td>
+            <td>
+              <input
+                type="date"
+                id="dob"
+                name="dob"
+                required
+                autocomplete="bday"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="age">Age:</label></td>
+            <td>
+              <input
+                type="number"
+                id="age"
+                name="age"
+                min="18"
+                max="80"
+                placeholder="ex: xx"
+                required
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td>Gender:</td>
+            <td>
+              <input type="radio" name="gender" value="Male" required /> Male
+              <input type="radio" name="gender" value="Female" /> Female
+              <input type="radio" name="gender" value="Others" /> Others
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="country">Select Country:</label></td>
+            <td>
+              <select id="country" name="country" required>
+                <option value="" disabled selected>Select country</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Upload Resume:</td>
+            <td>
+              <label class="upload-box">
+                <input
+                  type="file"
+                  name="resume"
+                  accept="application/pdf"
+                  required
+                />
+                <div class="upload-content">
+                  <span class="upload-icon">📄</span>
+                  <span class="upload-text">Upload existing file</span>
+                  <span class="upload-subtext">PDF only</span>
+                </div>
+              </label>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+      <fieldset>
+        <legend>Educational Information</legend>
+        <table cellpadding="8">
+          <tr>
+            <td><label for="qualification">Highest Qualification:</label></td>
+            <td>
+              <select id="qualification" name="qualification" required>
+                <option value="" disabled selected>Select qualification</option>
+                <option>Intermediate</option>
+                <option>Diploma</option>
+                <option>B.Tech</option>
+                <option>B.Sc</option>
+                <option>MCA</option>
+                <option>M.Tech</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="stream">Department / Stream:</label></td>
+            <td>
+              <input
+                type="text"
+                id="stream"
+                name="stream"
+                placeholder="ex: AI & Data Science"
+                required
+                autocomplete="organization-title"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="college">College / University:</label></td>
+            <td>
+              <input
+                type="text"
+                id="college"
+                name="college"
+                placeholder="ex: ABC University"
+                required
+                autocomplete="organization"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="year">Year of Passing:</label></td>
+            <td>
+              <input
+                type="number"
+                id="year"
+                name="year"
+                placeholder="ex: 2025"
+                required
+              />
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+      <fieldset>
+        <legend>Course Information</legend>
+        <table cellpadding="8">
+          <tr>
+            <td><label for="course">Select Course:</label></td>
+            <td>
+              <select id="course" name="course" required>
+                <option value="" disabled selected>Select course</option>
+                <option>Java</option>
+                <option>C++</option>
+                <option>React.JS</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>Python</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Delivery Mode:</td>
+            <td>
+              <input type="radio" name="mode" value="Online" required /> Online
+              <input type="radio" name="mode" value="Offline" /> Offline
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="institute">Institute Name:</label></td>
+            <td>
+              <input
+                type="text"
+                id="institute"
+                name="institute"
+                placeholder="ex: ABC Institute"
+                required
+                autocomplete="organization"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="feedback">Feedback:</label></td>
+            <td>
+              <textarea
+                id="feedback"
+                name="feedback"
+                rows="4"
+                placeholder="ex: Very good course and teaching"
+              ></textarea>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+      <fieldset>
+        <legend>Skills & Background</legend>
+        <table cellpadding="8">
+          <tr>
+            <td><label>Programming Knowledge:</label></td>
+            <td>
+              <input type="checkbox" name="skills" value="C" /> C
+              <input type="checkbox" name="skills" value="Java" /> Java
+              <input type="checkbox" name="skills" value="Python" /> Python
+              <input type="checkbox" name="skills" value="JavaScript" />
+              JavaScript
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="level">Skill Level:</label></td>
+            <td>
+              <select id="level" name="level">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+      <fieldset>
+        <legend>Social Media / Online Profiles</legend>
+        <table cellpadding="8">
+          <tr>
+            <td><label for="linkedin">LinkedIn:</label></td>
+            <td>
+              <input
+                type="url"
+                id="linkedin"
+                name="linkedin"
+                placeholder="https://linkedin.com/in/username"
+                autocomplete="url"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="github">GitHub:</label></td>
+            <td>
+              <input
+                type="url"
+                id="github"
+                name="github"
+                placeholder="https://github.com/username"
+                autocomplete="url"
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="portfolio">Portfolio:</label></td>
+            <td>
+              <input
+                type="url"
+                id="portfolio"
+                name="portfolio"
+                placeholder="https://yourwebsite.com"
+                autocomplete="url"
+              />
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <br />
+      <fieldset>
+        <legend>Confirmation</legend>
+        <table cellpadding="8">
+          <tr>
+            <td></td>
+            <td>
+              <input type="checkbox" name="terms" required /> I agree to the
+              terms and conditions
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+
+      <input type="submit" value="Register" />
+    </form>
+  </body>
+</html>
